@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# pytest
+.pytest_cache/
+
+# Database
+data/*.db
+
+# Log files
+logs/*.log
+
+# Generated reports
+output/*.csv
+output/*.xlsx
+output/*.png
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
