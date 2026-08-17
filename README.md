@@ -129,7 +129,7 @@ SQLiteへの接続とデータアクセス処理を担当します。
 ### 1. リポジトリを取得
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/kh74123/exchange-rate-tool.git
 cd exchange-rate-tool
 ```
 
